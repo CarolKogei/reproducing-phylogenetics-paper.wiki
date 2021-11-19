@@ -11,17 +11,18 @@ Reproducibility is explained as a process of conducting analysis with similar me
 In addition, scientist are advised to always strive for reproducible research.
 
 ## Scope of the Study
-The expected time frame is 14 days in which we expect to;
+The expected time frame is 7 days in which we expect to;
 
 **DNA Sequencing and Assembly**
 * Download data from [NCBI](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=ERP002199&o=acc_s%3Aa)
-* Convert SRA into FastQ for both Illumina and PacBio sequences
+* Convert SRA into FASTQ for both Illumina and PacBio sequences
 * Create a reference Genome
-  * Assemble the PacBio reads using Flye to produce a consensus Fasta which is our reference Genome
-* Align Illumina sequence reads with the assembled reference genome using sra toolkit
+  * Assemble the PacBio reads using Flye to produce a consensus FASTA which is our reference Genome
+* Align Illumina sequence reads with the assembled reference genome using samtools
   * Fix mate pairs
   * Sort 
   * Remove dups
-* Perform Variant calling 
+* Called SNPs on the aligned samples 
 
-**Phylogenetic and Phenotypic Analysis**
+* Phylogenetic and Phenotypic Analysis
+
