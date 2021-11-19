@@ -14,7 +14,7 @@ In addition, scientist are advised to always strive for reproducible research.
 The expected time frame is 14 days in which we expect to;
 
 **DNA Sequencing and Assembly**
-* Download data from ncbi
+* Download data from [NCBI](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=ERP002199&o=acc_s%3Aa)
 * Convert SRA into FastQ for both Illumina and PacBio sequences
 * Create a reference Genome
   * Assemble the PacBio reads using Flye to produce a consensus Fasta which is our reference Genome
