@@ -25,4 +25,5 @@ The expected time frame is 14 days in which we expect to;
   * Sort 
   * Remove dups
 * Perform Variant calling 
+
 **Phylogenetic and Phenotypic Analysis**
